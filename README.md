@@ -26,7 +26,7 @@ A clean, modern, and responsive To-Do List application built with React and Vite
     ```
 2.  Navigate to the project directory:
     ```sh
-    cd To-Do_List
+    cd todo-list
     ```
 3.  Install NPM packages:
     ```sh
